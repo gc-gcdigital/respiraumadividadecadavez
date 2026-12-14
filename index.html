@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Respira: uma dívida de cada vez – Guia prático + planilha</title>
+<meta name="claude:search" content="Página de vendas do infoproduto Respira: uma dívida de cada vez, um guia em PDF com plano de 30 dias e uma planilha para organizar dívidas. Visual calmo em azul-petróleo e âmbar, com botão de compra para checkout da Hotmart. Também conhecida como landing page de educação financeira e renegociação de dívidas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F2F6F7; --surface:#FFFFFF; --ink:#10303A; --muted:#4A6670; --brand:#0F5C6E; --soft:#DCEBEE;
+  --cta:#F5B642; --cta-ink:#2B1D00; --line:#CFDDE1; --deep:#0E2F39; --deep-ink:#EAF4F6;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0B1F26; --surface:#12303A; --ink:#E8F2F4; --muted:#9DB6BD; --brand:#7CC6D6; --soft:#163A45; --line:#24505D; --deep:#071419; --deep-ink:#E8F2F4;}}
+:root[data-theme="dark"]{--bg:#0B1F26; --surface:#12303A; --ink:#E8F2F4; --muted:#9DB6BD; --brand:#7CC6D6; --soft:#163A45; --line:#24505D; --deep:#071419; --deep-ink:#E8F2F4;}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.65 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Bricolage Grotesque",Georgia,"Times New Roman",serif;line-height:1.1;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(2.3rem,6.4vw,4.2rem);font-weight:800}
+h2{font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:700;margin-bottom:.6em}
+h3{font-size:1.25rem;font-weight:700;margin-bottom:.35em;letter-spacing:-.01em}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+.btn{display:inline-block;background:var(--cta);color:var(--cta-ink);font:700 1.1rem/1.2 "Bricolage Grotesque",system-ui,sans-serif;padding:19px 34px;border-radius:14px;text-decoration:none;box-shadow:0 8px 24px rgba(245,182,66,.35);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,summary:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.note{font-size:.9rem;color:var(--muted);margin-top:14px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--deep);color:var(--deep-ink);padding:84px 0 92px}
+.hero .wrap{position:relative;z-index:1}
+.ring{position:absolute;right:-140px;top:50%;width:560px;height:560px;margin-top:-280px;border-radius:50%;
+  background:radial-gradient(circle,rgba(124,198,214,.28),rgba(124,198,214,.06) 60%,transparent 70%);animation:breathe 9s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:scale(.82)}50%{transform:scale(1.08)}}
+@media (prefers-reduced-motion:reduce){.ring{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+.hero p.lead{font-size:1.28rem;color:#C5DCE1;margin:22px 0 32px;max-width:52ch}
+.badges{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:.95rem;color:#B5D0D6}
+.hero .tag{font-weight:600;color:#7CC6D6;margin-bottom:18px;font-size:1.05rem}
+
+/* identificação */
+.mirror{display:grid;gap:14px;margin-top:28px}
+.mirror blockquote{margin:0;padding:18px 22px;background:var(--surface);border-left:5px solid var(--brand);border-radius:0 12px 12px 0;font-size:1.12rem}
+.turn{margin-top:34px;font-size:1.3rem;font-weight:500;max-width:46ch}
+
+/* números */
+.stats{background:var(--soft)}
+.grid3{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:28px}
+.stat{background:var(--surface);border-radius:16px;padding:26px}
+.stat b{display:block;font:800 3rem/1 "Bricolage Grotesque",sans-serif;color:var(--brand);margin-bottom:10px}
+.src{font-size:.85rem;color:var(--muted);margin-top:18px}
+
+/* conteúdo */
+.cards{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));margin-top:30px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px}
+.card p{margin:0;color:var(--muted);font-size:1rem}
+
+/* plano 30 dias */
+.plan{background:var(--deep);color:var(--deep-ink)}
+.plan h2{color:var(--deep-ink)}
+.weeks{display:grid;gap:0;margin-top:30px;border-top:1px solid #24505D}
+.week{display:grid;grid-template-columns:150px 1fr;gap:12px 28px;padding:22px 0;border-bottom:1px solid #24505D}
+.week h3{color:#7CC6D6;margin:0}
+.week p{margin:0;color:#C5DCE1;font-size:1rem}
+@media (max-width:640px){.week{grid-template-columns:1fr}}
+
+/* planilha */
+.sheet{display:grid;gap:34px;grid-template-columns:1.1fr .9fr;align-items:center}
+@media (max-width:820px){.sheet{grid-template-columns:1fr}}
+.tabs{display:grid;gap:12px}
+.tab{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.tab b{font-family:"Bricolage Grotesque",sans-serif;color:var(--brand);display:block}
+.tab span{font-size:.97rem;color:var(--muted)}
+.mock{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.82rem;box-shadow:0 14px 40px rgba(16,48,58,.14)}
+.mock .bar{background:var(--brand);color:#fff;padding:10px 14px;font-weight:600}
+.mock table{width:100%;border-collapse:collapse}
+.mock th,.mock td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line)}
+.mock th{background:var(--soft);font-weight:600}
+.pill{padding:2px 9px;border-radius:99px;font-weight:600;font-size:.75rem;background:#F8D7D2;color:#7A1F12}
+.pill.ok{background:#DCEFD8;color:#1E5A16}
+.mock .scroll{overflow-x:auto}
+
+/* para quem */
+.two{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.two ul{margin:0;padding:0;list-style:none}
+.two li{padding:10px 0 10px 32px;position:relative;border-bottom:1px solid var(--line)}
+.two li::before{content:"";position:absolute;left:4px;top:18px;width:14px;height:8px;border-left:3px solid var(--brand);border-bottom:3px solid var(--brand);transform:rotate(-45deg)}
+.two .no li::before{border:none;content:"×";top:8px;left:6px;font-weight:800;color:#B64A3A;transform:none;width:auto;height:auto}
+
+/* oferta */
+.offer{background:var(--soft)}
+.box{max-width:640px;margin:0 auto;background:var(--surface);border-radius:22px;padding:40px 34px;text-align:center;border:2px solid var(--brand)}
+.box ul{list-style:none;padding:0;margin:22px 0 28px;text-align:left}
+.box li{padding:9px 0 9px 30px;position:relative;border-bottom:1px solid var(--line)}
+.box li::before{content:"✓";position:absolute;left:4px;color:var(--brand);font-weight:800}
+.box p{margin-left:auto;margin-right:auto}
+
+/* faq */
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:0 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600;padding:18px 0;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;font-size:1.4rem;line-height:1;color:var(--brand)}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);font-size:1rem}
+
+footer{padding:40px 0 120px;font-size:.85rem;color:var(--muted)}
+footer p{max-width:80ch}
+
+/* barra fixa mobile */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--deep);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:none;text-align:center}
+.sticky .btn{padding:14px 24px;width:100%;font-size:1rem}
+@media (max-width:760px){.sticky{display:block}section{padding:56px 0}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="ring" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="tag">Guia prático + planilha de controle de dívidas</p>
+    <h1>Você não precisa resolver tudo hoje. Só a próxima dívida.</h1>
+    <p class="lead">Um passo a passo de 30 dias para entender quanto você deve, parar de piorar a situação, negociar com segurança e voltar a respirar. Sem julgamento e sem promessa mágica.</p>
+    <a class="btn buy" href="#">Quero organizar minhas dívidas</a>
+    <div class="badges"><span>Acesso imediato por e-mail</span><span>PDF + planilha</span><span>Compra segura pela Hotmart</span></div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Se isso tem sido a sua rotina, este guia é para você</h2>
+    <div class="mirror">
+      <blockquote>O telefone toca e você tem medo de atender.</blockquote>
+      <blockquote>A fatura chega e você nem abre.</blockquote>
+      <blockquote>O dinheiro acaba antes do fim do mês, e você não sabe nem para onde foi.</blockquote>
+      <blockquote>Você já pensou em negociar, mas sente vergonha ou não sabe por onde começar.</blockquote>
+    </div>
+    <p class="turn">Dívida não define quem você é. É uma situação, e situações mudam quando existe um plano.</p>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap">
+    <h2>Você não está sozinho</h2>
+    <p>Mais de 8 em cada 10 famílias brasileiras têm algum tipo de dívida. O que muda a história é ter um método.</p>
+    <div class="grid3">
+      <div class="stat"><b>81,7%</b>das famílias brasileiras têm dívidas</div>
+      <div class="stat"><b>29,6%</b>estão com contas em atraso</div>
+      <div class="stat"><b>18,1%</b>declararam não ter nenhuma dívida: sair dessa situação é possível</div>
+    </div>
+    <p class="src">Fonte: CNC, Peic de setembro de 2026 (divulgada em 8/10/2026).</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>O que você recebe</h2>
+    <p>Um guia em PDF que você segue em ordem, mesmo cansado e sem energia, mais uma planilha pronta que faz as contas por você.</p>
+    <div class="cards">
+      <div class="card"><h3>Diagnóstico em 30 minutos</h3><p>Junte tudo o que você deve em uma lista só, descubra sua margem mensal e separe o que é urgente do que pode esperar. O medo diminui quando o problema ganha tamanho real.</p></div>
+      <div class="card"><h3>Como parar o sangramento</h3><p>Essenciais em primeiro lugar, fim do crédito novo, cuidado com o rotativo do cartão e com as “soluções rápidas” que viram golpe.</p></div>
+      <div class="card"><h3>Renegociação sem vergonha</h3><p>Onde negociar, o que dizer, perguntas que você deve fazer e seus direitos como consumidor. Com roteiro pronto para usar.</p></div>
+      <div class="card"><h3>Corte de gastos sem sofrimento</h3><p>Mercado, contas de casa, assinaturas e delivery: cortes inteligentes para liberar dinheiro sem desistir do plano em duas semanas.</p></div>
+      <div class="card"><h3>Ideias reais de renda extra</h3><p>Opções de baixo custo e baixo risco, e uma regra simples para o dinheiro extra não sumir no dia a dia.</p></div>
+      <div class="card"><h3>Como não voltar ao mesmo lugar</h3><p>Reserva de emergência começando pequena, orçamento simples e regras para usar o cartão sem cair de novo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="plan">
+  <div class="wrap">
+    <h2>O plano de 30 dias, dia por dia</h2>
+    <p style="color:#C5DCE1">Você não adivinha o que fazer: abre o guia no dia certo e executa a tarefa. Se atrasar um dia, retome sem culpa.</p>
+    <div class="weeks">
+      <div class="week"><h3>Semana 1</h3><p><b>Enxergar e proteger.</b> Reunir faturas, preencher a tabela de dívidas, calcular sua margem, separar urgentes e parar de usar crédito novo.</p></div>
+      <div class="week"><h3>Semana 2</h3><p><b>Negociar.</b> Preparar o roteiro, definir sua parcela máxima, negociar a dívida mais urgente e pedir a proposta por escrito.</p></div>
+      <div class="week"><h3>Semana 3</h3><p><b>Cortar e organizar.</b> Revisar assinaturas, mercado, internet, celular e energia, e definir tetos semanais de gastos.</p></div>
+      <div class="week"><h3>Semana 4</h3><p><b>Consolidar.</b> Negociar a segunda dívida, começar a renda extra, abrir a reserva de emergência e planejar os próximos 30 dias.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap sheet">
+    <div>
+      <h2>E uma planilha que faz as contas por você</h2>
+      <p>Chega de se perder em papéis e anotações. A planilha acompanha o guia e já vem com fórmulas prontas: você só preenche os valores.</p>
+      <div class="tabs">
+        <div class="tab"><b>Mapa de dívidas</b><span>Credor, valor, parcela, juros e atraso. A prioridade sugerida aparece automaticamente.</span></div>
+        <div class="tab"><b>Orçamento</b><span>Sua renda, suas despesas essenciais e a margem real que sobra para pagar dívidas.</span></div>
+        <div class="tab"><b>Acompanhamento mensal</b><span>Veja a dívida total cair mês a mês e mantenha a motivação.</span></div>
+        <div class="tab"><b>Como usar</b><span>Instruções simples para começar em poucos minutos.</span></div>
+      </div>
+    </div>
+    <div class="mock" aria-label="Exemplo ilustrativo da aba Mapa de dívidas">
+      <div class="bar">Mapa de dívidas</div>
+      <div class="scroll"><table>
+        <tr><th>Credor</th><th>Valor</th><th>Juros/mês</th><th>Prioridade</th></tr>
+        <tr><td>Cartão Banco X</td><td>R$ 1.800</td><td>12%</td><td><span class="pill">Urgente</span></td></tr>
+        <tr><td>Loja Z</td><td>R$ 640</td><td>3%</td><td><span class="pill ok">Importante</span></td></tr>
+        <tr><td>Empréstimo Y</td><td>R$ 4.200</td><td>2,1%</td><td><span class="pill ok">Importante</span></td></tr>
+      </table></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--soft)">
+  <div class="wrap">
+    <h2>Para quem é, e para quem não é</h2>
+    <div class="two">
+      <div><h3>É para você se…</h3><ul>
+        <li>Tem dívidas em vários lugares e não sabe por onde começar</li>
+        <li>Está com contas em atraso ou usando o rotativo do cartão</li>
+        <li>Quer negociar, mas tem medo ou vergonha</li>
+        <li>Quer um método simples, em pequenos passos</li>
+        <li>Quer sair do aperto e não voltar a ele</li></ul></div>
+      <div class="no"><h3>Não é para você se…</h3><ul>
+        <li>Procura uma promessa de “limpar o nome” em um dia</li>
+        <li>Espera ficar rico rápido sem mudar nenhum hábito</li>
+        <li>Busca assessoria jurídica ou contábil individual</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="offer">
+  <div class="wrap">
+    <div class="box">
+      <h2 style="margin-bottom:.3em">Comece hoje a respirar mais leve</h2>
+      <p>Você leva o guia completo e a planilha, tudo no seu e-mail logo após a compra.</p>
+      <ul>
+        <li>Guia prático “Respira: uma dívida de cada vez” em PDF</li>
+        <li>Plano de 30 dias com checklists por capítulo</li>
+        <li>Planilha de controle de dívidas com fórmulas prontas</li>
+        <li>Modelos de mensagem para negociar com credores</li>
+        <li>Lista de canais oficiais para buscar ajuda</li>
+      </ul>
+      <a class="btn buy" href="#">Quero meu guia + planilha agora</a>
+      <p class="note">Pagamento processado com segurança pela Hotmart. Acesso imediato após a confirmação.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Como vou receber o material?</summary><p>Após a confirmação do pagamento na Hotmart, você recebe o acesso ao PDF e à planilha por e-mail e pela área de compras da plataforma.</p></details>
+    <details><summary>Preciso entender de finanças?</summary><p>Não. O guia foi escrito em linguagem simples, em passos curtos, para quem está cansado e sem energia. A planilha já vem com as fórmulas prontas.</p></details>
+    <details><summary>Em que programa abro a planilha?</summary><p>É um arquivo Excel (.xlsx), que também abre no Google Planilhas e em aplicativos de planilha no celular.</p></details>
+    <details><summary>Isso vai limpar meu nome ou eliminar minhas dívidas?</summary><p>Não prometemos resultados específicos: cada situação é única. O guia ensina a organizar, priorizar e negociar com segurança. O resultado depende da sua aplicação e da sua realidade.</p></details>
+    <details><summary>O guia substitui um advogado ou consultor?</summary><p>Não. O material é informativo e reúne boas práticas e fontes públicas. Em casos complexos, procure um profissional, o Procon ou a Defensoria Pública, que o guia indica.</p></details>
+    <details><summary>Posso pedir reembolso?</summary><p>A compra é feita pela Hotmart e segue a política de garantia da plataforma. Confira os detalhes na tela de checkout.</p></details>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap" style="text-align:center">
+    <h2>Uma dívida de cada vez. Começando hoje.</h2>
+    <p style="margin-left:auto;margin-right:auto">Você já deu o primeiro passo ao chegar até aqui. O próximo é abrir o guia e olhar para o número.</p>
+    <a class="btn buy" href="#">Quero organizar minhas dívidas</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Respira: uma dívida de cada vez, por Douglas Sales. Este material é uma compilação organizada de informações públicas e boas práticas de organização financeira. É informativo e não substitui orientação de contador, advogado, defensor público ou consultor financeiro. Não prometemos resultados específicos. Regras, taxas e programas de renegociação mudam com frequência: confirme sempre nas fontes oficiais.</p>
+  </div>
+</footer>
+
+<div class="sticky"><a class="btn buy" href="#">Quero meu guia + planilha</a></div>
+
+<script>
+/* Cole aqui o link do checkout da Hotmart */
+var HOTMART_URL = "https://pay.hotmart.com/SEU-LINK-AQUI";
+document.querySelectorAll("a.buy").forEach(function(a){a.href = HOTMART_URL; a.rel = "noopener";});
+</script>
+</body>
+</html>
